@@ -6,7 +6,7 @@ A gentle little web app that coaches Christians to pray out loud with more confi
 No pressure, no awkward silences, no fear of "doing it wrong." Just small steps, simple
 prompts, and real practice.
 
-**Live site:** _(add your GitHub Pages link here once it's live)_
+**Live site:**  https://kennasai.github.io/lettucepray/
 
 ### What's inside
 - **Openings & Closings** — ways to begin and end a prayer, from simple to rich.
